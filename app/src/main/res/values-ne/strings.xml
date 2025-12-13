@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">डिजिटल चोक</string>
+    
+    <!-- Role Selection -->
+    <string name="select_your_role">आफ्नो भूमिका छान्नुहोस्</string>
+    <string name="i_am_customer">मलाई कामदार चाहिन्छ</string>
+    <string name="customer_description">आफ्नो कामको लागि दक्ष कामदार खोज्नुहोस्</string>
+    <string name="i_am_worker">म कामदार हुँ</string>
+    <string name="worker_description">आफ्नो सेवा प्रदान गर्नुहोस् र काममा लाग्नुहोस्</string>
+    <string name="switch_role">भूमिका बदल्नुहोस्</string>
+    
+    <!-- Customer Home -->
+    <string name="customer_welcome">दक्ष कामदार खोज्नुहोस्</string>
+    <string name="customer_welcome_sub">प्रमाणित व्यावसायिकहरूबाट सहयोग पाउनुहोस्</string>
+    <string name="search_for_workers">कामदार खोज्नुहोस्…</string>
+    <string name="see_all">सबै हेर्नुहोस्</string>
+    
+    <!-- Worker Dashboard -->
+    <string name="worker_dashboard">मेरो ड्यासबोर्ड</string>
+    <string name="setup_profile">प्रोफाइल सेटअप गर्नुहोस्</string>
+    <string name="tap_to_setup">विवरण थप्न ट्याप गर्नुहोस्</string>
+    
+    <!-- Profile Edit -->
+    <string name="edit_profile">प्रोफाइल सम्पादन</string>
+    <string name="tap_to_add_photo">फोटो थप्न ट्याप गर्नुहोस्</string>
+    <string name="basic_info">आधारभूत जानकारी</string>
+    <string name="your_skills">तपाईंका सीपहरू</string>
+    <string name="select_your_skills">लागू हुने सबै छान्नुहोस्</string>
+    <string name="select_at_least_one_skill">कृपया कम्तिमा एउटा सीप छान्नुहोस्</string>
+    <string name="experience_and_rate">अनुभव र दर</string>
+    <string name="years_experience">अनुभव</string>
+    <string name="years">वर्ष</string>
+    <string name="hourly_rate">प्रति घण्टा दर</string>
+    <string name="about_you">तपाईंको बारेमा</string>
+    <string name="describe_yourself">आफ्नो अनुभव र सेवाहरू वर्णन गर्नुहोस्…</string>
+    <string name="add_photo">फोटो थप्नुहोस्</string>
+    <string name="take_photo">फोटो खिच्नुहोस्</string>
+    <string name="choose_from_gallery">ग्यालरीबाट छान्नुहोस्</string>
+    <string name="camera_permission_denied">क्यामेरा अनुमति अस्वीकृत</string>
+    <string name="error_loading_image">छवि लोड गर्दा त्रुटि</string>
+    <string name="enter_your_name">कृपया नाम लेख्नुहोस्</string>
+    <string name="total_jobs">कुल कामहरू</string>
+    <string name="total_reviews">समीक्षाहरू</string>
+    <string name="my_reviews">मेरा समीक्षाहरू</string>
+    <string name="no_reviews_yet">अहिलेसम्म कुनै समीक्षा छैन।\nसमीक्षा प्राप्त गर्न काम पूरा गर्नुहोस्!</string>
+    
+    <!-- Review Dialog -->
+    <string name="review_for">%1$s को लागि समीक्षा</string>
+    <string name="your_rating">तपाईंको रेटिङ</string>
+    <string name="your_review">तपाईंको समीक्षा</string>
+    <string name="select_rating">कृपया रेटिङ छान्नुहोस्</string>
+    <string name="enter_your_review">कृपया समीक्षा लेख्नुहोस्</string>
+    <string name="review_submitted">समीक्षाको लागि धन्यवाद!</string>
+    <string name="submit">पेश गर्नुहोस्</string>
+    
+    <!-- Main Screen -->
+    <string name="welcome_title">डिजिटल चोक</string>
+    <string name="welcome_subtitle">आफ्नो समुदायमा दक्ष कामदारहरूसँग\nजोडिनुहोस्</string>
+    <string name="get_started_prompt">सुरु गर्नुहोस्</string>
+    <string name="create_profile">आफ्नो प्रोफाइल बनाउनुहोस्</string>
+    <string name="or_divider">— वा —</string>
+    <string name="browse_workers">कामदारहरू हेर्नुहोस्</string>
+    <string name="browse_categories">श्रेणीहरू हेर्नुहोस्</string>
+    
+    <!-- Voice Onboarding / Profile Creation -->
+    <string name="create_profile_title">आफ्नो प्रोफाइल बनाउनुहोस्</string>
+    <string name="create_profile_subtitle">टाइप गर्नुहोस् वा बोलेर विवरण भर्नुहोस्</string>
+    <string name="your_name">तपाईंको नाम</string>
+    <string name="enter_name_hint">नाम लेख्नुहोस्</string>
+    <string name="mic_for_name">नाम बोल्न ट्याप गर्नुहोस्</string>
+    <string name="tap_mic_or_type">💡 बोल्न माइक ट्याप गर्नुहोस्, वा टाइप गर्नुहोस्</string>
+    <string name="your_skill">तपाईंको सीप / पेशा</string>
+    <string name="enter_skill_hint">जस्तै: प्लम्बर, इलेक्ट्रिसियन</string>
+    <string name="mic_for_skill">सीप बोल्न ट्याप गर्नुहोस्</string>
+    <string name="skill_examples">💡 उदाहरण: प्लम्बर, इलेक्ट्रिसियन, सिकर्मी, रंगाइ</string>
+    <string name="your_phone">फोन नम्बर (ऐच्छिक)</string>
+    <string name="enter_phone_hint">सम्पर्क नम्बर</string>
+    <string name="your_location">तपाईंको ठेगाना</string>
+    <string name="enter_location_hint">जस्तै: कालान्की, काठमाडौं</string>
+    <string name="save_profile">प्रोफाइल सेभ गर्नुहोस्</string>
+    <string name="profile_saved">प्रोफाइल सेभ भयो!</string>
+    <string name="voice_not_supported">यो उपकरणमा आवाज इनपुट समर्थित छैन</string>
+    <string name="listening">सुन्दैछु…</string>
+    
+    <!-- Worker List -->
+    <string name="worker_list_title">कामदारहरू</string>
+    <string name="nearby_workers">नजिकका कामदारहरू</string>
+    <string name="search_hint">कामदार खोज्नुहोस्…</string>
+    <string name="no_workers_found">कुनै कामदार भेटिएन</string>
+    <string name="loading">लोड हुँदैछ…</string>
+    <string name="error_generic">केही गलत भयो</string>
+    <string name="retry">पुन: प्रयास</string>
+    <string name="all_skills">सबै सीपहरू</string>
+    <string name="filter">फिल्टर</string>
+    <string name="available_now">अहिले उपलब्ध</string>
+    
+    <!-- Worker Detail -->
+    <string name="call">कल गर्नुहोस्</string>
+    <string name="whatsapp">व्हाट्सएप</string>
+    <string name="worker_details">कामदार विवरण</string>
+    <string name="contact_worker">सम्पर्क गर्नुहोस्</string>
+    <string name="rating">रेटिङ</string>
+    <string name="location">ठेगाना</string>
+    <string name="skills">सीपहरू</string>
+    <string name="available">उपलब्ध</string>
+    <string name="not_available">उपलब्ध छैन</string>
+    
+    <!-- Categories -->
+    <string name="categories">श्रेणीहरू</string>
+    <string name="category_plumber">प्लम्बर</string>
+    <string name="category_electrician">इलेक्ट्रिसियन</string>
+    <string name="category_carpenter">सिकर्मी</string>
+    <string name="category_painter">रंगाइ</string>
+    <string name="category_mason">डकर्मी</string>
+    <string name="category_cleaner">सफाइकर्मी</string>
+    <string name="category_gardener">माली</string>
+    <string name="category_driver">चालक</string>
+    <string name="category_cook">खाना पकाउने</string>
+    <string name="category_helper">सहायक</string>
+    <string name="category_tailor">दर्जी</string>
+    <string name="category_mechanic">मेकानिक</string>
+    <string name="category_other">अन्य</string>
+    
+    <!-- Settings -->
+    <string name="settings">सेटिङ्स</string>
+    <string name="language">भाषा</string>
+    <string name="select_language">भाषा छान्नुहोस्</string>
+    <string name="english">English</string>
+    <string name="nepali">नेपाली</string>
+    <string name="notifications">सूचनाहरू</string>
+    <string name="about">बारेमा</string>
+    <string name="version">संस्करण</string>
+    <string name="privacy_policy">गोपनीयता नीति</string>
+    <string name="terms_of_service">सेवाका सर्तहरू</string>
+    <string name="rate_app">एप रेट गर्नुहोस्</string>
+    <string name="share_app">एप शेयर गर्नुहोस्</string>
+    <string name="contact_us">सम्पर्क गर्नुहोस्</string>
+    
+    <!-- Accessibility -->
+    <string name="mic_button_desc">आवाज इनपुटको लागि माइक्रोफोन बटन</string>
+    
+    <!-- Worker Detail -->
+    <string name="worker_detail_title">कामदार विवरण</string>
+    <string name="per_hour">प्रति घण्टा</string>
+    <string name="availability">उपलब्धता</string>
+    <string name="call_now">अहिले कल गर्नुहोस्</string>
+    <string name="contact">सम्पर्क</string>
+    <string name="reviews">समीक्षाहरू</string>
+    <string name="write_review">समीक्षा लेख्नुहोस्</string>
+    <string name="years_exp">वर्ष अनुभव</string>
+    <string name="verified">प्रमाणित</string>
+    <string name="success_favorite_added">मनपर्नेमा थपियो</string>
+    <string name="success_favorite_removed">मनपर्नेबाट हटाइयो</string>
+    
+    <!-- Translation -->
+    <string name="translate">अनुवाद गर्नुहोस्</string>
+    <string name="show_original">मूल देखाउनुहोस्</string>
+    <string name="translating">अनुवाद गर्दै…</string>
+    <string name="translation_failed">अनुवाद असफल भयो</string>
+    <string name="translation_model_downloading">अनुवाद मोडेल डाउनलोड गर्दै…</string>
+    
+    <!-- Common -->
+    <string name="ok">ठीक छ</string>
+    <string name="cancel">रद्द गर्नुहोस्</string>
+    <string name="save">सेभ गर्नुहोस्</string>
+    <string name="delete">मेटाउनुहोस्</string>
+    <string name="edit">सम्पादन</string>
+    <string name="close">बन्द गर्नुहोस्</string>
+    <string name="back">पछाडि</string>
+    <string name="next">अर्को</string>
+    <string name="done">सकियो</string>
+    <string name="yes">हो</string>
+    <string name="no">होइन</string>
+</resources>
