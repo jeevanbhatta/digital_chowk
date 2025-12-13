@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Background circle for visual balance -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,54m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0"/>
+    
+    <!-- Stylized "D" for Digital Chok - representing a marketplace/chok -->
+    <path
+        android:fillColor="#FF6B35"
+        android:pathData="M34,32h12c11.05,0 20,8.95 20,20v4c0,11.05 -8.95,20 -20,20h-12v-44z"/>
+    
+    <!-- Inner cutout for the D -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,40h4c6.63,0 12,5.37 12,12v4c0,6.63 -5.37,12 -12,12h-4v-28z"/>
+    
+    <!-- Small accent dot representing the "chok" (marketplace) -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M72,36m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0"/>
+</vector>
+
