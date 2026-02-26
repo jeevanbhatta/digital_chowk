@@ -39,6 +39,11 @@ captures/
 .idea/dictionaries
 .idea/libraries
 .idea/caches
+.idea/androidTestResultsUserPreferences.xml
+.idea/deploymentTargetSelector.xml
+.idea/deviceManager.xml
+.idea/.name
+.idea/markdown.xml
 
 # Keystore files
 *.jks
