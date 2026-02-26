@@ -64,10 +64,22 @@ class WorkerListActivity : AppCompatActivity() {
 
         rvWorkers.layoutManager = LinearLayoutManager(this)
         adapter = WorkerAdapter(emptyList(),
+            onItemClick = { worker -> openWorkerDetail(worker) },
             onCallClick = { worker -> dialPhone(worker.phoneNumber) },
             onWhatsAppClick = { worker -> openWhatsApp(worker.phoneNumber) }
         )
         rvWorkers.adapter = adapter
+    }
+
+    private fun openWorkerDetail(worker: WorkerProfile) {
+        val intent = Intent(this, WorkerDetailActivity::class.java)
+        intent.putExtra("worker_id", worker.id)
+        intent.putExtra("worker_name", worker.name)
+        intent.putExtra("worker_skill", worker.skill)
+        intent.putExtra("worker_location", worker.location)
+        intent.putExtra("worker_phone", worker.phoneNumber)
+        intent.putExtra("worker_rating", worker.rating)
+        startActivity(intent)
     }
 
     private fun setupToolbar() {
@@ -182,6 +194,7 @@ class WorkerListActivity : AppCompatActivity() {
 
     class WorkerAdapter(
         private var workers: List<WorkerProfile>,
+        private val onItemClick: (WorkerProfile) -> Unit,
         private val onCallClick: (WorkerProfile) -> Unit,
         private val onWhatsAppClick: (WorkerProfile) -> Unit
     ) : RecyclerView.Adapter<WorkerAdapter.WorkerViewHolder>() {
@@ -223,6 +236,7 @@ class WorkerListActivity : AppCompatActivity() {
             holder.location.text = "📍 ${worker.location}"
             holder.rating.text = String.format("%.1f", worker.rating)
 
+            holder.card.setOnClickListener { onItemClick(worker) }
             holder.btnCall.setOnClickListener { onCallClick(worker) }
             holder.btnWhatsApp.setOnClickListener { onWhatsAppClick(worker) }
         }

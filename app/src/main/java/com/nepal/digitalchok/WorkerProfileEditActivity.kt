@@ -257,8 +257,8 @@ class WorkerProfileEditActivity : AppCompatActivity() {
             return
         }
 
-        // Create profile
-        val profile = WorkerProfile(
+        // Create profile using factory method for proper skills handling
+        val profile = WorkerProfile.create(
             id = existingProfile?.id ?: java.util.UUID.randomUUID().toString(),
             name = name,
             skill = skills.first(), // Primary skill
